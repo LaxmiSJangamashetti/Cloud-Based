@@ -1,0 +1,5 @@
+{
+  "name": "CloudVault",
+  "description": "Cloud-Based Personal Data Leak Detector for scanning, masking, and assessing sensitive personal information in TXT, PDF, and DOCX documents.",
+  "requestFramePermissions": []
+}
